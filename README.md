@@ -25,7 +25,7 @@
 
 ###
 
-<p data-importer="text" align="left">I'm a mix of Full Stack Developer and DevOps Engineer, with some information security along the way. 10+ years in IT, from writing the app to keeping it running in production.<br><br>- 💻 Full stack: web apps and REST APIs with Python (Django), React and Next.js<br>- ⚙️ DevOps: CI/CD pipelines, Docker, Kubernetes, Linux and observability<br>- 🔐 Security: DevSecOps, hardening and code review<br>- 🧩 Creator of CyberyPurge, a Chrome and Edge extension that reloads pages without the cache<br>- 🌐 Portfolio: <a href="https://nathannogueira.com">nathannogueira.com</a></p>
+<p data-importer="text" align="left">I'm a mix of Full Stack Developer and DevOps Engineer, with some information security along the way. 10+ years in IT, from writing the app to keeping it running in production.<br><br>- 💻 Full stack: web apps and REST APIs with Python (Django), React and Next.js<br>- ⚙️ DevOps: CI/CD pipelines, Docker, Kubernetes, Linux and observability<br>- 🔐 Security: DevSecOps, hardening and code review<br>- 🦀 Creator of <a href="https://ruxtui.com">RuxtUI</a>, native UI components for desktop apps in Rust (GPUI), in the style of shadcn/ui<br>- 🧩 Creator of CyberyPurge, a Chrome and Edge extension that reloads pages without the cache<br>- 🌐 Portfolio: <a href="https://nathannogueira.com">nathannogueira.com</a></p>
 
 ###
 
